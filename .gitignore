@@ -1,0 +1,34 @@
+# Build output
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+*.user
+*.suo
+
+# Visual Studio artifacts
+.vs/
+*.rsuser
+*.userosscache
+*.sln.docstates
+
+# NuGet packages
+packages/
+*.nupkg
+*.snupkg
+
+# Publish output
+publish/
+PublishProfiles/
+
+# Azure deployment artifacts
+*.SetParameters.xml
+*.deploy.cmd
+*.SourceManifest.xml
+*.deploy-readme.txt
+
+# OS files
+.DS_Store
+Thumbs.db
